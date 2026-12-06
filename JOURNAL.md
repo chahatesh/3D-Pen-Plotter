@@ -13,6 +13,7 @@ So I printed in a new case and I tried to put a screw into it but it just wouldn
 But everything else looks good. The entire part is a little chunky. Okay, pen fits but it's very tight and I also need to add a few more things to it.
 
 Overall took me about 15 Minutes
-![Part done](photos/case-v2.jpg)
+
+![Part done](photos/V1OfHolder.JPG)
 
 **Total time: 0.25h**
